@@ -12,8 +12,11 @@ env/
 
 # Secrets / local
 .env
-*.env
 
-# OS / VS Code local
+# Modelo treinado local - nao versionar
+*.pkl
+*.joblib
+
+# OS
 .DS_Store
 Thumbs.db
