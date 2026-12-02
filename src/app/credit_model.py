@@ -30,12 +30,11 @@ def build_pipeline(df: pd.DataFrame):
   preprocessor = ColumnTransformer(
     transformers=[
       ("num", Pipeline([
-        ("imputer", SimpleImputer(strategy="median")),
-        ("scaler", StandardScaler()),
+        ("imputer", SimpleImputer(strategy="median")), ("scaler", StandardScaler())
       ]), num_cols),
       ("cat", Pipeline([
-        ("imputer", SimpleImputer(strategy="most_frequent")),
-        ("encoder", OneHotEncoder(handle_unknown="ignore")),
+        ("imputer", SimpleImputer(strategy="most_frequent")), 
+        ("encoder", OneHotEncoder(handle_unknown="ignore"))
       ]), cat_cols)
     ]
   )
@@ -94,7 +93,7 @@ def predict_single_client(client: dict):
   proba = model.predict_proba(df)[0]
   classes = list(model.named_steps["classifier"].classes_)
   probs = {str(c): float(p) for c, p in zip(classes, proba)}
-  decisao = { "Good": "APROVADO", "Standard": "ANALISE", "Poor": "NEGADO" }.get(pred, "ANALISE")
+  decisao = { "Good": "APROVADO", "Standard": "ANÁLISE", "Poor": "NEGADO" }.get(pred, "ANÁLISE")
 
   return { "score_credito": pred, "probabilidades": probs, "decisao": decisao }
   
