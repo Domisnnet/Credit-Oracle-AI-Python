@@ -271,13 +271,13 @@ with tab3:
     st.json(metrics["report"])
 
 # --- FOOTER ---
-st.markdown("""
-<div class="footer">
-  <div class="footer-left">
-    <h4>© Credit Oracle AI 2026 - Todos os Direitos Reservados</h4>
-  </div>
-  <div class="footer-right">
-    <h4>Python • Streamlit • Scikit-Learn</h4>
-  </div>
-</div>
-""", unsafe_allow_html=True)
+footer_html = ""
+footer_html += '<div class="footer">'
+footer_html += '<div class="footer-left">'
+footer_html += '<h4>© Credit Oracle AI 2026 - Todos os Direitos Reservados</h4>'
+footer_html += '<div>'
+footer_html += '<div class="footer-right">'
+footer_html += '<h4>Python • Streamlit • Scikit-Learn</h4>'
+footer_html += '</div>'
+footer_html += '</div>'
+st.markdown(footer_html, unsafe_allow_html=True)
