@@ -275,7 +275,7 @@ footer_html = ""
 footer_html += '<div class="footer">'
 footer_html += '<div class="footer-left">'
 footer_html += '<h4>© Credit Oracle AI 2026 - Todos os Direitos Reservados</h4>'
-footer_html += '<div>'
+footer_html += '</div>'
 footer_html += '<div class="footer-right">'
 footer_html += '<h4>Python • Streamlit • Scikit-Learn</h4>'
 footer_html += '</div>'
