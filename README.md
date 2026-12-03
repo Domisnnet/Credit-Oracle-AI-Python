@@ -87,28 +87,40 @@ PYTHON_VERSION=3.11.0
 
 <h4> Clonar o Repositório:</h4>
 
+```bash
 git clone https://github.com/Domisnnet/Credit-Oracle-AI-Python.git
+```
 
 <h4>Acessar a pasta:</h4>
 
+```bash
 cd Credit-Oracle-AI-Python
+```
 
 <h4>Criar e ativar o ambiente virtual:</h4>
 
+```bash
 python -m venv .venv
 .venv\Scripts\activate
+```
 
 <h4>Instalar as dependências:</h4>
 
+```bash
 pip install -r requirements.txt
+```
 
 <h4>Rodar a aplicação:</h4>
 
+```bash
 streamlit run src/app/frontend.py
+```
 
 <h4>Crie um arquivo `.env` na raiz com:</h4>
 
+```bash
 GOOGLE_API_KEY=sua_chave_aqui
+```
 
 ---
 
