@@ -108,7 +108,7 @@ PYTHON_VERSION=3.11.0
 
 > Sem Planilha. Sem Chute Manual. Sem Sair da Tela. É formulário + modelo + probabilidade + decisão.
 
-<h3>Por que `Random Forest` e não regra fixa?</h3>
+<h3>Por que <code>Random Forest</code> e não regra fixa?</h3>
 
 > O `Random Forest` aprende o padrão a partir de `clientes.csv`, com acurácia e relatório de classificação. Com regra fixa , cada exceção nova exigiria mudar o código à mão.
 
